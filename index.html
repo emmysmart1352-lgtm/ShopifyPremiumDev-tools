@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Shopify Premium Developmental Tools</title>
+</head>
+<body>
+
+<h1>Shopify Premium Developmental Tools</h1>
+
+<h2>SEO Tool - $29</h2>
+<button onclick="buy('seo')">Buy</button>
+
+<h2>AI Tool - $49</h2>
+<button onclick="buy('ai')">Buy</button>
+
+<script>
+function buy(tool) {
+  window.location.href = "/api/checkout?tool=" + tool;
+}
+</script>
+
+</body>
+</html>
